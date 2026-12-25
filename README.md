@@ -1,8 +1,8 @@
 # Eedi · Mining Misconceptions in Mathematics
 
-[2024 Kaggle competition](https://www.kaggle.com/competitions/eedi-mining-misconceptions-in-mathematics) · **Silver medal** · 43rd place · Four-person team
+[2024 Kaggle competition](https://www.kaggle.com/competitions/eedi-mining-misconceptions-in-mathematics) · [Silver medal](https://bryanyhwu.vercel.app/eedi-silver.webp) · 43rd of 1,446 teams (top 3%) · Team of four
 
-I cleaned the training data, wrote the training code, and ran fine-tuning experiments for our team's language model. The model ranked possible explanations for each incorrect answer to a multiple-choice math question.
+I worked with my teammates to clean the data, write training code, and run LoRA fine-tuning experiments. Our language model ranked the misconceptions most likely to explain each incorrect answer to a multiple-choice math question.
 
 ## Why the answer matters
 
