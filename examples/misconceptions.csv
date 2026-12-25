@@ -1,0 +1,3 @@
+MisconceptionId,MisconceptionName
+101,Adds the numerators and denominators separately
+102,Multiplies the denominators but adds the original numerators without rescaling
